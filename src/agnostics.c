@@ -358,11 +358,8 @@ static void reset_test (GtkWidget *wid, gpointer data)
 
 static void show_log (GtkWidget *wid, gpointer data)
 {
-    if (fork () == 0)
-    {
-        execl ("/usr/bin/xdg-open", "xdg-open", logfile, NULL);
-        exit (0);
-    }
+    char *args[] = { "/usr/bin/xdg-open", logfile, NULL };
+    g_spawn_async (NULL, args, NULL, G_SPAWN_DEFAULT, NULL, NULL, NULL, NULL);
 }
 
 /* Handler for click on tree view check box */
