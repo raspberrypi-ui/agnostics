@@ -1,0 +1,116 @@
+# Japanese translations for agnostics package.
+# Copyright (C) 2027 THE agnostics'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the agnostics package.
+# Akira Ouchi <akkiesoft@marokun.net>, 2027.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: agnostics\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 23:51+0900\n"
+"PO-Revision-Date: 2027-01-01 23:31+0900\n"
+"Last-Translator: Akira Ouchi <akkiesoft@marokun.net>\n"
+"Language-Team: none\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. create marked-up display text and add to list store
+#: src/agnostics.c:199
+#, c-format
+msgid ""
+"<b>%s</b>\n"
+"%s"
+msgstr ""
+"<b>%s</b>\n"
+"%s"
+
+#: src/agnostics.c:202
+msgid "Not Run"
+msgstr "未実行"
+
+#: src/agnostics.c:265
+msgid "Aborted"
+msgstr "中止"
+
+#: src/agnostics.c:270
+msgid "<span foreground=\"#FF0000\"><b>FAIL</b></span>"
+msgstr "<span foreground=\"#FF0000\"><b>失敗</b></span>"
+
+#: src/agnostics.c:275
+msgid "<span foreground=\"#00FF00\"><b>PASS</b></span>"
+msgstr "<span foreground=\"#00FF00\"><b>成功</b></span>"
+
+#: src/agnostics.c:304
+#, c-format
+msgid "Cancelling..."
+msgstr "キャンセル中..."
+
+#: src/agnostics.c:306
+#, c-format
+msgid "Running %s..."
+msgstr "%s を実行中..."
+
+#: src/agnostics.c:306
+msgid "tests"
+msgstr "テスト"
+
+#. setting transient in the UI file doesn't work - but then, logically, it can't...
+#: src/agnostics.c:325
+msgid "Running tests..."
+msgstr "テスト中..."
+
+#: src/agnostics.c:350
+msgid "Not run"
+msgstr "未実行"
+
+#: src/agnostics.c:458
+msgid "Test"
+msgstr "テスト"
+
+#: src/agnostics.c:463
+msgid "Run Test?"
+msgstr "実行?"
+
+#: src/agnostics.c:470
+msgid "Result"
+msgstr "結果"
+
+#: data/agnostics.ui:32
+msgid "label"
+msgstr "ラベル"
+
+#: data/agnostics.ui:59
+msgid "_Cancel"
+msgstr "キャンセル (_C)"
+
+#: data/agnostics.ui:74
+msgid "_OK"
+msgstr "_OK"
+
+#: data/agnostics.ui:108 data/agnostics.desktop.in:3
+#: data/agnostics.desktop.in:4
+msgid "Raspberry Pi Diagnostics"
+msgstr "Raspberry Pi の診断"
+
+#: data/agnostics.ui:149
+msgid "_Close"
+msgstr "閉じる (_C)"
+
+#: data/agnostics.ui:163
+msgid "Show _Log"
+msgstr "ログを表示 (_L)"
+
+#: data/agnostics.ui:178
+msgid "Re_set"
+msgstr "リセット (_S)"
+
+#: data/agnostics.ui:193
+msgid "_Run Tests"
+msgstr "テストを実行 (_R)"
+
+#: data/agnostics.desktop.in:5
+msgid "Test the Raspberry Pi hardware"
+msgstr "Raspberry Pi のハードウェアをテストします"
